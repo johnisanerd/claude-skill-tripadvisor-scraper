@@ -1,0 +1,29 @@
+{
+  "name": "claude-skill-tripadvisor-scraper",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Tripadvisor Scraper. Places and Reviews as Structured JSON, powered by the Apify Tripadvisor API.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-tripadvisor-scraper",
+      "source": "./apify-tripadvisor-scraper",
+      "skills": "./",
+      "description": "Give it a query and search mode returns ranked Tripadvisor places with rating, review count, location, and a placeId; reviews mode turns any placeId into full review rows with text, rating, review date, trip date and type, language, and author fields. Ten regional domains, paging",
+      "keywords": [
+        "tripadvisor",
+        "scraper",
+        "apify",
+        "json",
+        "mcp",
+        "claude"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
